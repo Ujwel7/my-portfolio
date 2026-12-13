@@ -1,0 +1,234 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#050805">
+    <title>Ujwel Girish | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <a href="#home" class="logo">
+            <img src="images/uj-logo.png" alt="Ujwel Logo">
+        </a>
+
+        <button class="menu-toggle" id="menuToggle"
+                aria-label="Toggle navigation">☰</button>
+
+        <nav class="navbar nav-menu" id="navMenu">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#software">Software</a>
+            <a href="#works">Works</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- HOME -->
+    <section class="home" id="home">
+        <div class="home-content">
+            <p class="welcome-text">WELCOME TO MY CREATIVE WORLD</p>
+            <h1 class="shine-text"><span>Ujwel Girish</span></h1>
+            <h3>Graphic Designer | Video Editor</h3>
+
+            <p class="hero-description">
+                Graphic Designer &amp; Video Editor with 3 years of
+                experience in visual design, video production,
+                motion graphics, and digital content creation.
+                Skilled in transforming creative concepts into
+                impactful visual experiences through strategic
+                design and professional storytelling.
+            </p>
+
+            <div class="home-buttons">
+                <a href="#works" class="btn">Explore My Works</a>
+                <a href="#contact" class="btn btn-outline">Contact Me</a>
+            </div>
+        </div>
+
+        <div class="home-image">
+            <div class="floating-card card-one">Creative Vision</div>
+            <img src="images/ujwel.png" alt="Ujwel Girish">
+            <div class="floating-card card-two">Visual Storytelling</div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+        <p class="section-tag">GET TO KNOW ME</p>
+        <h2 class="section-title">About <span>Me</span></h2>
+
+        <div class="about-content glass-card">
+            <h3>Ujwel Girish</h3>
+            <p>
+                I am a creative Graphic Designer and Video Editor
+                passionate about creating meaningful visual experiences.
+                I enjoy transforming ideas into creative designs,
+                engaging videos and unique brand identities.
+            </p>
+            <p><strong>Location:</strong> Thrissur, Kerala</p>
+            <p><strong>Experience:</strong> 3 Years</p>
+        </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section" id="skills">
+        <p class="section-tag">WHAT I DO</p>
+        <h2 class="section-title">My <span>Skills</span></h2>
+
+        <div class="skills-container">
+            <div class="skill-card glass-card">
+                <span class="skill-number">01</span>
+                <h3>Graphic Designing</h3>
+                <p>Creative visual designs and digital artwork.</p>
+            </div>
+
+            <div class="skill-card glass-card">
+                <span class="skill-number">02</span>
+                <h3>Motion Graphics</h3>
+                <p>Creative motion design, animation and dynamic visual storytelling.</p>
+            </div>
+
+            <div class="skill-card glass-card">
+                <span class="skill-number">03</span>
+                <h3>Video Editing</h3>
+                <p>Engaging video edits and visual storytelling.</p>
+            </div>
+
+            <div class="skill-card glass-card">
+                <span class="skill-number">04</span>
+                <h3>Color Grading</h3>
+                <p>Enhancing visuals with cinematic color tones.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SOFTWARE -->
+    <section class="section" id="software">
+        <p class="section-tag">MY CREATIVE TOOLS</p>
+        <h2 class="section-title">Software <span>Skills</span></h2>
+
+        <div class="software-carousel">
+            <div class="carousel-track">
+                <div class="software-item"><img src="images/logo1.png" alt="Photoshop"></div>
+                <div class="software-item"><img src="images/logo2.png" alt="Illustrator"></div>
+                <div class="software-item"><img src="images/logo3.png" alt="Lightroom"></div>
+                <div class="software-item"><img src="images/logo4.png" alt="Premiere Pro"></div>
+                <div class="software-item"><img src="images/logo5.png" alt="CapCut"></div>
+                <div class="software-item"><img src="images/logo6.png" alt="After Effects"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WORKS -->
+    <section class="section" id="works">
+        <p class="section-tag">MY CREATIVE JOURNEY</p>
+        <h2 class="section-title">Selected <span>Works</span></h2>
+
+        <div class="work-buttons">
+            <button class="work-btn" onclick="showWorks('graphic', this)">Graphic Designing</button>
+            <button class="work-btn" onclick="showWorks('motion-graphics', this)">Motion Graphics</button>
+            <button class="work-btn" onclick="showWorks('video', this)">Video Editing</button>
+            <button class="work-btn" onclick="showWorks('color', this)">Color Grading</button>
+        </div>
+
+        <!-- GRAPHIC DESIGNING -->
+        <div class="works-category" id="graphic">
+            <div class="works-grid">
+                <div class="work-item"><img src="images/gd1.png" alt="Graphic Design 1"></div>
+                <div class="work-item"><img src="images/gd2.jpeg" alt="Graphic Design 2"></div>
+                <div class="work-item"><img src="images/gd3.jpeg" alt="Graphic Design 3"></div>
+                <div class="work-item"><img src="images/gd4.jpeg" alt="Graphic Design 4"></div>
+                <div class="work-item"><img src="images/gd5.jpeg" alt="Graphic Design 5"></div>
+                <div class="work-item"><img src="images/gd6.jpeg" alt="Graphic Design 6"></div>
+                <div class="work-item"><img src="images/gd7.png" alt="Graphic Design 7"></div>
+                <div class="work-item"><img src="images/gd8.jpeg" alt="Graphic Design 8"></div>
+            </div>
+        </div>
+
+        <!-- MOTION GRAPHICS -->
+        <div class="works-category" id="motion-graphics">
+            <div class="works-grid">
+                <div class="work-item"><video src="images/mg1.mp4" playsinline preload="metadata"></video></div>
+                <div class="work-item"><video src="images/mg2.mp4" playsinline preload="metadata"></video></div>
+                <div class="work-item"><video src="images/mg3.mp4" playsinline preload="metadata"></video></div>
+                <div class="work-item"><video src="images/mg4.mp4" playsinline preload="metadata"></video></div>
+                <div class="work-item"><video src="images/mg5.mp4" playsinline preload="metadata"></video></div>
+            </div>
+        </div>
+
+        <!-- VIDEO EDITING -->
+        <div class="works-category" id="video">
+            <div class="works-grid">
+                <div class="work-item"><video src="images/vd1.mp4" playsinline preload="metadata"></video></div>
+                <div class="work-item"><video src="images/vd2.mp4" playsinline preload="metadata"></video></div>
+                <div class="work-item"><video src="images/vd3.mp4" playsinline preload="metadata"></video></div>
+                <div class="work-item"><video src="images/vd4.mp4" playsinline preload="metadata"></video></div>
+                <div class="work-item"><video src="images/vd5.mp4" playsinline preload="metadata"></video></div>
+                <div class="work-item"><video src="images/vd6.mp4" playsinline preload="metadata"></video></div>
+                <div class="work-item"><video src="images/vd7.mp4" playsinline preload="metadata"></video></div>
+                <div class="work-item"><video src="images/vd8.mp4" playsinline preload="metadata"></video></div>
+                <div class="work-item"><video src="images/vd9.mp4" playsinline preload="metadata"></video></div>
+                <div class="work-item"><video src="images/vd10.mp4" playsinline preload="metadata"></video></div>
+            </div>
+        </div>
+
+        <!-- COLOR GRADING -->
+        <div class="works-category" id="color">
+            <div class="works-grid">
+                <div class="work-item"><video src="images/cd1.mp4" playsinline preload="metadata"></video></div>
+                <div class="work-item"><video src="images/cd2.mp4" playsinline preload="metadata"></video></div>
+                <div class="work-item"><video src="images/cd3.mp4" playsinline preload="metadata"></video></div>
+                <div class="work-item"><video src="images/cd4.mp4" playsinline preload="metadata"></video></div>
+                <div class="work-item"><video src="images/cd5.mp4" playsinline preload="metadata"></video></div>
+                <div class="work-item"><img src="images/cd6.jpeg" alt="Color Grading 6"></div>
+                <div class="work-item"><img src="images/cd7.jpeg" alt="Color Grading 7"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section" id="contact">
+        <p class="section-tag">LET'S CONNECT</p>
+        <h2 class="section-title">Contact <span>Me</span></h2>
+
+        <div class="contact-grid">
+            <div class="contact-card glass-card">
+                <h3>Email</h3>
+                <p>Let's connect through email</p>
+                <a href="mailto:ujwelng@gmail.com">ujwelng@gmail.com</a>
+            </div>
+
+            <div class="contact-card glass-card">
+                <h3>Phone</h3>
+                <p>Feel free to get in touch</p>
+                <a href="tel:+917561094053">+91 75610 94053</a>
+            </div>
+
+            <div class="contact-card glass-card">
+                <h3>Instagram</h3>
+                <p>Follow my creative journey</p>
+                <a href="https://www.instagram.com/uj.wel/" target="_blank" rel="noopener noreferrer">@uj.wel</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <p>© 2026 Ujwel Girish. All Rights Reserved.</p>
+    </footer>
+
+    <!-- IMAGE / VIDEO POPUP -->
+    <div class="image-popup" id="imagePopup">
+        <button class="popup-close" id="popupClose" aria-label="Close popup">&times;</button>
+        <div class="popup-content" id="popupContent"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
